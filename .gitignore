@@ -1,0 +1,11 @@
+# Global (applies everywhere)
+node_modules/
+.env
+
+# Backend specific
+backend/dist/
+backend/node_modules/
+
+# Frontend specific
+frontend/build/
+frontend/node_modules/
